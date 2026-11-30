@@ -6,3 +6,5 @@ langchain-ollama
 sentence-transformers
 faiss-cpu
 pypdf
+langchain-huggingface
+langchain-groq
